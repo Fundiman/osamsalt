@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+    <title>OSAM Salt | Premium Himalayan Rock Salt & Industrial Minerals Exporter</title>
+    <meta name="description" content="Founded in 2016 in Lahore, Pakistan, OSAM Salt is a leading manufacturer and exporter of premium Himalayan Rock Salt, Talc, Fluorspar, and Silica Quartz to over 10 countries.">
+    <link rel="canonical" href="https://www.osamsalt.com/about"> 
+    <meta name="robots" content="index, follow">
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.osamsalt.com/about"> 
+    <meta property="og:title" content="OSAM Salt | Premium Himalayan Rock Salt & Industrial Minerals Exporter">
+    <meta property="og:description" content="Leading processor and global supplier of premium Himalayan Rock Salt and industrial minerals based in Lahore, Pakistan. Serving 10+ countries.">
+    <meta property="og:image" content="https://www.osamsalt.com/images/og-share.jpg"> 
+
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OSAM Salt | Premium Himalayan Rock Salt & Industrial Minerals Exporter">
+    <meta name="twitter:description" content="Leading processor and global supplier of premium Himalayan Rock Salt and industrial minerals based in Lahore, Pakistan. Serving 10+ countries.">
+    <meta name="twitter:image" content="https://www.osamsalt.com/images/og-share.jpg"> 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "OSAM Salt",
+  "url": "https://www.osamsalt.com",
+  "logo": "https://www.osamsalt.com/logo.png",
+  "foundingDate": "2016",
+  "description": "OSAM Salt is a leading manufacturer, processor, supplier, and exporter of premium Himalayan Rock Salt, Calcium Fluoride (Fluorspar), Talc, and Silica Quartz. Based in Lahore, Pakistan, we deliver high-quality natural minerals to customers worldwide.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lahore",
+    "addressCountry": "PK"
+  },
+  "knowsAbout": [
+    "Himalayan Rock Salt",
+    "Calcium Fluoride",
+    "Fluorspar",
+    "Talc",
+    "Silica Quartz",
+    "Mineral Processing",
+    "Global Logistics",
+    "Private Labeling"
+  ],
+  "slogan": "To provide premium-quality natural mineral products through responsible sourcing, advanced processing, and exceptional customer service.",
+  "knowsLanguage": ["en"],
+  "award": [
+    "Exporting to more than 10 countries",
+    "Trusted by 20+ international business partners"
+  ]
+}
+</script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        osam: {
+                            blue: '#2c5da7',   // Classic deep blue from branding identity
+                            teal: '#1faec4',   // Electric teal highlight from branding identity
+                            dark: '#0e1726',   // Ultimate depth typography contrast
+                            slate: '#1b2a47',  // Soft slate backgrounds
+                            light: '#f8fafc',  // Ultra bright modern background
+                            accent: '#101d30'  // Premium deep navy accent
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .premium-blur {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px rgba(44, 93, 167, 0.15);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #2c5da7 0%, #1faec4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .pulse-glow-teal {
+            animation: pulse-glow 2s infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(31, 174, 196, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 12px rgba(31, 174, 196, 0);
+            }
+        }
+
+        /* Active styling for mineral interactive matrix */
+        .active-mineral {
+            border-color: #1faec4 !important;
+            background-color: #f1f5f9 !important;
+            box-shadow: 0 10px 25px -5px rgba(31, 174, 196, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-osam-light text-slate-700 antialiased font-sans">
+
+    <nav class="sticky top-0 z-50 bg-white/95 border-b border-slate-100 premium-blur py-3">
+        <div class="container max-w-7xl mx-auto px-4 flex justify-between items-center">
+            
+            
+            <a href="#" class="flex items-center gap-3 group no-underline">
+                <img src="logo.png" alt="OSAM Salt Logo" class="h-12 w-auto md:h-14 object-contain transition-transform duration-300 group-hover:scale-105">
+            </a>
+
+            
+            <div class="flex items-center gap-2 md:gap-4">
+                <a href="#about" class="hidden sm:inline-flex px-4 py-2 text-sm font-semibold text-slate-600 hover:text-osam-blue transition-colors no-underline">
+                    About
+                </a>
+                <a href="#products" class="hidden sm:inline-flex px-4 py-2 text-sm font-semibold text-slate-600 hover:text-osam-teal transition-colors no-underline">
+                    Products
+                </a>
+                <a href="https://wa.me/923454647821?text=Hello%20OSAM%20Salt%2C%20I%20saw%20your%20digital%20brochure%20and%20want%20to%20inquire%20about%20your%20salt%20and%20mineral%20products." 
+                   target="_blank"
+                   class="hidden sm:flex items-center gap-2 px-5 py-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold rounded-full transition-all text-sm shadow-md pulse-glow-teal no-underline">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Contact via WhatsApp</span>
+                </a>
+                <button id="menu-btn" onclick="toggleMenu()" class="sm:hidden flex items-center justify-center w-10 h-10 rounded-xl text-slate-600 hover:bg-slate-100 transition-colors">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden sm:hidden border-t border-slate-100 bg-white px-4 py-3 space-y-2">
+            <a href="#about" onclick="toggleMenu()" class="block px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-osam-light hover:text-osam-blue transition-colors no-underline">About</a>
+            <a href="#products" onclick="toggleMenu()" class="block px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-osam-light hover:text-osam-teal transition-colors no-underline">Products</a>
+            <a href="https://wa.me/923454647821?text=Hello%20OSAM%20Salt%2C%20I%20saw%20your%20digital%20brochure%20and%20want%20to%20inquire%20about%20your%20salt%20and%20mineral%20products." target="_blank" class="flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-[#25D366] hover:bg-green-50 transition-colors no-underline">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Contact via WhatsApp</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-slate-950">
+        
+        <div class="absolute inset-0">
+            <img src="https://picsum.photos/id/1015/1600/900" alt="Himalayan Salt Range" class="w-full h-full object-cover object-center opacity-40 scale-105 transform duration-1000 ease-out" id="hero-bg">
+            <div class="absolute inset-0 bg-gradient-to-t from-osam-dark via-osam-dark/70 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-osam-blue/30 via-transparent to-osam-teal/20"></div>
+        </div>
+        
+        <div class="container max-w-7xl mx-auto px-4 py-20 relative z-10 text-center">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 premium-blur border border-white/20 text-osam-teal font-semibold text-xs mb-8 uppercase tracking-widest mx-auto">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#25D366] animate-pulse"></span>
+                Processing Authentic Minerals Since 2016
+            </div>
+
+            <h1 class="text-4xl md:text-7xl font-black font-display text-white leading-tight tracking-tight mb-6">
+                Rise. Refine. <span class="text-gradient">Reach.</span>
+            </h1>
+            
+            <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-300 leading-relaxed mb-10 font-light">
+                Unprocessed sea minerals are plagued by modern chemical runoff and microplastics. Protect your processes, products, and livestock with unrefined Himalayan rock salt crystals and industrial minerals sourced straight from the ancient Salt Range.
+            </p>
+
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto">
+                <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20looking%20for%20information%20on%20your%20current%20available%20mineral%20and%20salt%20stock." 
+                   target="_blank"
+                   class="w-full sm:w-auto flex items-center justify-center gap-3 px-8 py-4 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-lg rounded-2xl shadow-2xl transition-all duration-300 transform hover:-translate-y-1 no-underline">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Discuss Your Order</span>
+                </a>
+                <a href="#products" class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-white/15 hover:bg-white/25 text-white font-bold text-lg rounded-2xl premium-blur border border-white/10 transition-all no-underline">
+                    <span>Explore Products</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+
+            
+            <div class="row max-w-4xl mx-auto mt-16 g-4 justify-content-center">
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 premium-blur">
+                        <p class="text-3xl md:text-4xl font-extrabold text-white font-display mb-1">2016</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Trading Heritage</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 premium-blur">
+                        <p class="text-3xl md:text-4xl font-extrabold text-osam-teal font-display mb-1">98.8%</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Purity Ratio</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 premium-blur">
+                        <p class="text-3xl md:text-4xl font-extrabold text-white font-display mb-1">10+</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Export Ports</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 premium-blur">
+                        <p class="text-3xl md:text-4xl font-extrabold text-osam-teal font-display mb-1">24Hr</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Direct Response</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="container max-w-7xl mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <p class="text-xs uppercase tracking-[0.25em] text-osam-teal font-extrabold mb-3 font-display text-center">About OSAM Salt</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-display text-osam-dark mb-8 text-center">Our Story</h2>
+
+                <div class="space-y-5 text-slate-600 font-light text-base leading-relaxed">
+                    <p>
+                        Founded in 2016, OSAM Salt is a leading manufacturer, processor, supplier, and exporter of premium Himalayan Rock Salt, Calcium Fluoride (Fluorspar), Talc, and Silica Quartz. Based in Lahore, Pakistan, we are dedicated to delivering high-quality natural minerals to customers worldwide through reliable sourcing, advanced processing, and strict quality control.
+                    </p>
+                    <div id="story-extra" class="space-y-5 hidden sm:block">
+                        <p>
+                            Our Himalayan Rock Salt is sourced directly from Pakistan's world-renowned Himalayan Salt Range, celebrated for producing one of the purest and oldest natural salt deposits on Earth. Every product is carefully processed to preserve its natural purity, exceptional quality, and distinctive characteristics.
+                        </p>
+                        <p>
+                            Since our establishment, OSAM Salt has built a strong international presence by exporting to more than 10 countries and serving over 20 valued business partners across diverse industries. Our continued growth is driven by a commitment to excellence, dependable service, competitive pricing, and long-term customer relationships.
+                        </p>
+                        <p>
+                            We offer a comprehensive portfolio of natural mineral products for the food, industrial, agricultural, pharmaceutical, water treatment, chemical, and decorative sectors. Whether supplying bulk raw materials or customized product solutions, we ensure that every shipment meets international quality standards and our customers' specific requirements.
+                        </p>
+                        <p>
+                            At OSAM Salt, we believe that quality, integrity, and customer satisfaction are the foundation of sustainable business. By combining Pakistan's rich natural resources with modern manufacturing practices and efficient global logistics, we continue to deliver products that create value for our clients around the world.
+                        </p>
+                    </div>
+                    <button id="story-toggle" onclick="toggleStory()" class="text-osam-teal font-bold text-sm hover:text-osam-blue transition-colors sm:hidden">
+                        Read more <i class="fa-solid fa-chevron-down text-xs ml-1" id="story-toggle-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+            
+            <div class="row g-4 mt-12">
+                <div class="col-md-6">
+                    <div class="bg-osam-light border border-slate-200/60 rounded-3xl p-8 h-full">
+                        <div class="w-14 h-14 rounded-2xl bg-osam-blue/10 text-osam-blue flex items-center justify-center text-2xl mb-5">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3 class="text-xl font-bold font-display text-osam-dark mb-3">Our Mission</h3>
+                        <p class="text-slate-500 font-light text-sm leading-relaxed">
+                            To provide premium-quality natural mineral products through responsible sourcing, advanced processing, and exceptional customer service while building long-term partnerships across global markets.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="bg-osam-light border border-slate-200/60 rounded-3xl p-8 h-full">
+                        <div class="w-14 h-14 rounded-2xl bg-osam-teal/10 text-osam-teal flex items-center justify-center text-2xl mb-5">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="text-xl font-bold font-display text-osam-dark mb-3">Our Vision</h3>
+                        <p class="text-slate-500 font-light text-sm leading-relaxed">
+                            To become a globally recognized and trusted supplier of Himalayan Rock Salt and industrial minerals by consistently delivering quality, innovation, and sustainable business practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold font-display text-osam-dark mb-8 text-center">Why Choose OSAM Salt?</h3>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Established industry experience since 2016</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Premium-quality Himalayan Rock Salt and industrial minerals</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Exporting to more than 10 countries</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Trusted by 20+ international business partners</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Modern processing and quality assurance standards</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Competitive pricing with reliable global logistics</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Customized packaging and private labeling solutions</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flex items-start gap-3 p-4 rounded-2xl bg-osam-light border border-slate-200/60 h-full">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-600">Customer-focused approach with long-term partnerships</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="standards" class="py-24 bg-white relative overflow-hidden">
+        <div class="container max-w-7xl mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <p class="text-xs uppercase tracking-[0.25em] text-osam-teal font-extrabold mb-3 font-display">Purity Analysis</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-display text-osam-dark mb-4">The Truth In The Compound</h2>
+                <p class="text-slate-500 font-light text-lg">
+                    Tap the key elements below to analyze why our naturally aged minerals outclass ocean-synthesized and low-grade alternative suppliers.
+                </p>
+            </div>
+
+            
+            <div class="flex flex-col lg:flex-row gap-6 items-stretch">
+                <div class="w-full lg:w-5/12">
+                    <div class="flex flex-col gap-3" id="mineral-selectors">
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4 active-mineral" data-compound="purity">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-osam-blue/10 text-osam-blue flex items-center justify-center shrink-0 text-sm sm:text-base font-bold">98.8%</div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">Purity Level</h4>
+                                <p class="text-slate-500 mb-0 text-xs">Min 98.8% NaCl</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4" data-compound="moisture">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-osam-teal/10 text-osam-teal flex items-center justify-center shrink-0 text-sm sm:text-base font-bold">&lt;0.2%</div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">Moisture Content</h4>
+                                <p class="text-slate-500 mb-0 text-xs">Max 0.2%</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4" data-compound="packaging">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-slate-200 text-slate-600 flex items-center justify-center shrink-0 text-sm sm:text-base"><i class="fa-solid fa-box"></i></div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">Packaging Options</h4>
+                                <p class="text-slate-500 mb-0 text-xs">PP bags / Bulk / Jumbo</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4" data-compound="hardness">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shrink-0 text-sm sm:text-base"><i class="fa-solid fa-gem"></i></div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">Hardness</h4>
+                                <p class="text-slate-500 mb-0 text-xs">Under 40ppm</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4" data-compound="ph">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 text-sm sm:text-base font-bold">pH</div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">pH Balance</h4>
+                                <p class="text-slate-500 mb-0 text-xs">Neutral 7-8</p>
+                            </div>
+                        </div>
+
+                        <div class="p-3 sm:p-4 rounded-2xl bg-osam-light hover:bg-slate-100 border border-slate-200/60 cursor-pointer transition-all duration-300 flex items-center gap-3 sm:gap-4" data-compound="mesh">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 text-sm sm:text-base"><i class="fa-solid fa-border-all"></i></div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-osam-dark mb-0.5 text-sm sm:text-base">Crystal Free Fall</h4>
+                                <p class="text-slate-500 mb-0 text-xs">30-40 mesh</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="w-full lg:w-7/12 flex">
+                    <div class="bg-osam-dark p-6 sm:p-8 lg:p-10 rounded-3xl text-white shadow-2xl relative overflow-hidden w-full">
+                        <div class="absolute -right-16 -top-16 w-48 h-48 rounded-full bg-osam-teal/20 blur-3xl"></div>
+                        
+                        <div class="relative z-10" id="mineral-display">
+                            <div class="flex items-center gap-3 sm:gap-4 mb-4 sm:mb-6 flex-wrap">
+                                <span class="px-3 py-1 bg-osam-teal/20 border border-osam-teal/30 rounded-lg font-mono text-xs text-osam-teal font-bold uppercase tracking-wider" id="display-formula">Spec</span>
+                                <h3 class="font-black font-display text-white mb-0 text-xl sm:text-2xl" id="display-title">Purity Level</h3>
+                            </div>
+                            
+                            <p class="text-slate-300 mb-6 sm:mb-8 text-sm sm:text-base leading-relaxed" id="display-desc">
+                                Our Himalayan Rock Salt guarantees a minimum sodium chloride concentration of 98.8%, ensuring premium quality for food, industrial, and agricultural applications.
+                            </p>
+
+                            <div class="space-y-3 sm:space-y-4" id="spec-details-container">
+                                <div class="bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-5">
+                                    <div class="flex items-center gap-3 sm:gap-4">
+                                        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-osam-blue/20 text-osam-teal flex items-center justify-center shrink-0 text-xl">
+                                            <i class="fa-solid fa-flask"></i>
+                                        </div>
+                                        <div class="min-w-0">
+                                            <p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mb-0.5">Specification Value</p>
+                                            <p class="font-black text-white font-display mb-0 text-base sm:text-xl" id="display-value">Minimum 98.8% NaCl</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-5">
+                                    <div class="flex items-center gap-3 sm:gap-4">
+                                        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-osam-teal/20 text-osam-teal flex items-center justify-center shrink-0 text-xl">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+                                        <div class="min-w-0">
+                                            <p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mb-0.5">Quality Standard</p>
+                                            <p class="font-bold text-white mb-0 text-sm sm:text-base" id="display-standard">Meets international food-grade and industrial-grade standards</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 bg-osam-light">
+        <div class="container max-w-7xl mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <p class="text-xs uppercase tracking-[0.25em] text-osam-teal font-extrabold mb-3 font-display">Corporate Portfolio</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-display text-osam-dark mb-4">Sourced & Processed Collections</h2>
+                <p class="text-slate-500 font-light text-lg">
+                    Meticulously ground, designed, or mined. Select a category below to filter our standard supply catalogs.
+                </p>
+
+                
+                <div class="flex flex-wrap gap-2 justify-center mt-8">
+                    <button class="px-5 py-2.5 rounded-full font-bold text-sm transition-all duration-300 filter-btn active-filter bg-osam-blue text-white shadow-lg shadow-blue-100" data-filter="all">All Specialties</button>
+                    <button class="px-5 py-2.5 rounded-full font-bold text-sm transition-all duration-300 filter-btn bg-white text-slate-500 hover:text-osam-blue border border-slate-200" data-filter="edible">Edible & Decor</button>
+                    <button class="px-5 py-2.5 rounded-full font-bold text-sm transition-all duration-300 filter-btn bg-white text-slate-500 hover:text-osam-blue border border-slate-200" data-filter="agriculture">Agriculture & Livestock</button>
+                    <button class="px-5 py-2.5 rounded-full font-bold text-sm transition-all duration-300 filter-btn bg-white text-slate-500 hover:text-osam-blue border border-slate-200" data-filter="industrial">Industrial Minerals</button>
+                </div>
+            </div>
+
+            
+            <div class="row g-4" id="products-grid">
+                
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="edible">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.30.56%20PM.jpeg" alt="Fine white granulated table salt mounded in a clear glass bowl" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Fine Granulated</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Premium Refined Table Salt</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                High-purity fine granulated salt ideal for culinary, food processing, and table use. Carefully refined to ensure consistent grain size, free-flowing properties, and clean taste.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Premium%20Refined%20Table%20Salt%20product%20options%20and%20stock%20pricing." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Table Salt</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="edible">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.37.20%20PM.jpeg" alt="Light-pink coarse Himalayan salt crystals piled in a dark ceramic bowl with a wooden spoon" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Wellness & Spa</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Himalayan Pink Bath Salt</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                Pure coarse pink Himalayan salt crystals ideal for bath soaks, spa treatments, and wellness rituals. Naturally rich in trace minerals to soothe muscles, soften skin, and promote relaxation.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Himalayan%20Pink%20Bath%20Salt%20for%20wellness%20and%20spa%20use." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Bath Salt</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="agriculture">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.30.58%20PM.jpeg" alt="Metal bowl filled with large translucent and semi-opaque white salt crystals in coarse raw form" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Livestock Grade</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Livestock Salt & Mineral Blocks</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                Coarse white salt crystals and compressed mineral blocks formulated for animal nutrition. Supports metabolic function, trace mineral balance, and healthy development in cattle, sheep, and horses.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Livestock%20Salt%20and%20Mineral%20Blocks%20for%20animal%20nutrition." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Livestock Salt</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="edible">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.36.40%20PM.jpeg" alt="Savory appetizers served on a thick solid slab of pink Himalayan rock salt with matching salt bowls" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Culinary & Architecture</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Himalayan Salt Cooking Blocks</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                Thick solid slabs of pure pink Himalayan salt for grilling, searing, serving, and curing. Naturally imparts a delicate mineral flavor while providing a stunning presentation for culinary and spa applications.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Himalayan%20Salt%20Cooking%20Blocks%20and%20slabs." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Salt Blocks</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="industrial">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.30.57%20PM%20(1).jpeg" alt="Top-down view of fine white refined salt filling a round metal testing pan in a quality control setting" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Industrial Grade</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Industrial Grade Refined Salt</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                High-purity refined salt for industrial processing, chemical manufacturing, and water treatment applications. Consistently graded for reliable performance in large-scale operations.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Industrial%20Grade%20Refined%20Salt%20for%20processing." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Industrial Salt</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-6 product-item" data-category="industrial">
+                    <div class="bg-white border border-slate-100 hover-lift rounded-3xl overflow-hidden flex flex-col h-full shadow-sm">
+                        <div class="relative overflow-hidden group h-64">
+                            <img src="assets/WhatsApp%20Image%202026-07-07%20at%202.30.57%20PM.jpeg" alt="Top-down view of a round container filled with fine bright white processed salt in a testing environment" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <span class="absolute top-4 left-4 bg-white/95 premium-blur px-3 py-1 rounded-full text-[10px] font-bold text-osam-blue shadow-md uppercase tracking-wider">Water Treatment</span>
+                        </div>
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-lg font-bold text-osam-dark mb-3">Water Softener & De-icing Salt</h3>
+                            <p class="text-slate-500 text-xs mb-6 leading-relaxed">
+                                High-purity salt pellets and crystals formulated for water softening systems and winter de-icing operations. Low insoluble content ensures efficient regeneration and clear melt results.
+                            </p>
+                            <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20interested%20in%20your%20Water%20Softener%20and%20De-icing%20Salt%20products." 
+                               target="_blank"
+                               class="w-full text-center py-3 bg-osam-blue hover:bg-osam-teal text-white rounded-xl font-bold text-xs transition-all duration-300 no-underline mt-auto flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Discuss Water Treatment Salt</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contact" class="py-24 bg-osam-dark text-white relative overflow-hidden">
+        
+        <div class="absolute inset-0">
+            <img src="https://picsum.photos/id/1019/1600/900" alt="Lahore Office Hub" class="w-full h-full object-cover object-center opacity-10">
+            <div class="absolute inset-0 bg-gradient-to-b from-osam-dark via-osam-dark to-slate-950"></div>
+        </div>
+
+        <div class="container max-w-7xl mx-auto px-4 relative z-10">
+            <div class="row g-5">
+                
+                
+                <div class="col-lg-5">
+                    <span class="text-xs uppercase tracking-[0.25em] text-osam-teal font-extrabold mb-3 block font-display">Contact Center</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold font-display text-white mb-6">Let's Coordinate Your Sourcing</h2>
+                    <p class="text-slate-400 font-light mb-8 text-sm leading-relaxed">
+                        Need specialized chemical structures or rapid scheduling? Connect directly with our administrative team. We coordinate all parameters straight to our communication network for rapid validation.
+                    </p>
+
+                    <div class="space-y-3">
+                        
+                        <a href="https://wa.me/923454647821?text=Hi%20OSAM%20Salt%2C%20I%20am%20messaging%20you%20from%20your%20digital%20brochure%20site%20to%20connect%20with%20your%20coordination%20office." 
+                           target="_blank" 
+                           class="flex items-center gap-4 p-3 bg-white/5 border border-white/10 hover:border-osam-teal/50 rounded-2xl transition-all no-underline text-inherit group">
+                            <div class="w-10 h-10 bg-[#25D366]/10 text-[#25D366] rounded-xl flex items-center justify-center text-lg">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-0.5">Chat Directly</p>
+                                <p class="text-sm font-bold text-white group-hover:text-osam-teal transition-all mb-0">+92 345 4647821</p>
+                            </div>
+                        </a>
+
+                        
+                        <a href="mailto:osamsalt@gmail.com" class="flex items-center gap-4 p-3 bg-white/5 border border-white/10 hover:border-osam-teal/50 rounded-2xl transition-all no-underline text-inherit group">
+                            <div class="w-10 h-10 bg-osam-blue/10 text-osam-teal rounded-xl flex items-center justify-center text-lg">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-0.5">Official Corporate Email</p>
+                                <p class="text-sm font-bold text-white group-hover:text-osam-teal transition-all mb-0">osamsalt@gmail.com</p>
+                            </div>
+                        </a>
+
+                        
+                        <div class="flex items-center gap-4 p-3 bg-white/5 border border-white/10 rounded-2xl">
+                            <div class="w-10 h-10 bg-white/10 text-slate-300 rounded-xl flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-0.5">Corporate Headquarters</p>
+                                <p class="text-xs font-medium text-slate-300 mb-0 leading-relaxed">
+                                    Office no 2, First Floor, UBL Bank Building, Block B, Pak-Arab Housing Scheme, Lahore, 54000, Pakistan
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-7">
+                    <div class="bg-white/5 border border-white/10 p-4 rounded-[2.5rem] premium-blur shadow-2xl">
+                        <div class="relative overflow-hidden rounded-3xl h-[420px] bg-slate-900">
+                            
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.319337277667!2d74.35117817587503!3d31.432874474254284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919078865d9d0c3%3A0x13fc2aa861cd5089!2sOSAM%20CONSULTANTS%20Pvt.%20Limited!5e0!3m2!1sen!2s!4v1783164908158!5m2!1sen!2s" 
+                                class="w-full h-full border-0 rounded-3xl shadow-inner opacity-90 hover:opacity-100 transition-opacity duration-300" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-osam-dark py-12 border-t border-white/10 text-slate-400 text-xs">
+        <div class="container max-w-7xl mx-auto px-4">
+            <div class="row g-4 align-items-center justify-between">
+                <div class="col-md-6 flex items-center gap-3">
+                    <img src="logo.png" alt="OSAM Salt Logo" class="h-14 w-auto object-contain opacity-90">
+                </div>
+                <div class="col-md-6 text-md-end text-[10px] text-slate-500">
+                    <p class="mb-1">&copy; 2026 OSAM Salt. Sourced, Prepared & Verified in Pakistan.</p>
+                    <p class="mb-0">Authorized corporate representative office Lahore, PK.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Interactive accordion logic for objection crushing FAQs
+        // Technical Specifications Selector Data
+        const specData = {
+            purity: {
+                title: "Purity Level",
+                formula: "98.8%",
+                desc: "Our Himalayan Rock Salt guarantees a minimum sodium chloride concentration of 98.8%, ensuring premium quality for food, industrial, and agricultural applications.",
+                value: "Minimum 98.8% NaCl",
+                standard: "Meets international food-grade and industrial-grade standards",
+                icon: "fa-flask"
+            },
+            moisture: {
+                title: "Moisture Content",
+                formula: "<0.2%",
+                desc: "Our advanced drying and processing methods maintain ultra-low moisture levels, preventing clumping and ensuring free-flowing consistency during storage and transport.",
+                value: "Maximum 0.2%",
+                standard: "Exceeds export quality dryness thresholds",
+                icon: "fa-droplet"
+            },
+            packaging: {
+                title: "Packaging Options",
+                formula: "Bag",
+                desc: "Flexible packaging solutions tailored to your logistics requirements, from standard PP bags to bulk tanker loads and jumbo shipping bags.",
+                value: "50 kg PP bags / Bulk tankers / Jumbo bags",
+                standard: "Custom labeling and private branding available",
+                icon: "fa-box"
+            },
+            hardness: {
+                title: "Hardness",
+                formula: "40ppm",
+                desc: "Our salt maintains optimal hardness levels for industrial processing, ensuring consistent performance in water softening and chemical applications.",
+                value: "Under 40ppm (+/- 10%)",
+                standard: "Ideal for water treatment and industrial processes",
+                icon: "fa-gem"
+            },
+            ph: {
+                title: "pH Balance",
+                formula: "pH 7-8",
+                desc: "With a neutral pH range of 7-8, our Himalayan Rock Salt is suitable for consumption, agricultural use, and water treatment without altering pH balance.",
+                value: "7-8",
+                standard: "Neutral range suitable for all applications",
+                icon: "fa-flask"
+            },
+            mesh: {
+                title: "Crystal Salt Free Fall",
+                formula: "30-40",
+                desc: "Consistently graded to 30-40 mesh granulation for uniform dissolution and optimal performance across culinary, industrial, and agricultural processes.",
+                value: "30-40 mesh",
+                standard: "Consistent granulation for uniform performance",
+                icon: "fa-border-all"
+            }
+        };
+
+        // Mobile hamburger menu toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('hidden');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        }
+
+        // Story read more toggle for mobile
+        function toggleStory() {
+            const extra = document.getElementById('story-extra');
+            const icon = document.getElementById('story-toggle-icon');
+            const btn = document.getElementById('story-toggle');
+            if (extra.classList.contains('hidden')) {
+                extra.classList.remove('hidden');
+                extra.classList.add('block');
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+                btn.textContent = 'Show less ';
+                btn.appendChild(icon);
+            } else {
+                extra.classList.remove('block');
+                extra.classList.add('hidden');
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+                btn.textContent = 'Read more ';
+                btn.appendChild(icon);
+            }
+        }
+
+        // Interactive Selector logic
+        $('#mineral-selectors').on('click', '> div', function() {
+            $('#mineral-selectors > div').removeClass('active-mineral bg-slate-100 border-osam-teal/20').addClass('bg-osam-light border-slate-200/60');
+            $(this).addClass('active-mineral bg-slate-100 border-osam-teal/20');
+
+            const comp = $(this).data('compound');
+            const data = specData[comp];
+
+            $('#mineral-display').fadeOut(200, function() {
+                $('#display-formula').text(data.formula);
+                $('#display-title').text(data.title);
+                $('#display-desc').text(data.desc);
+                $('#display-value').text(data.value);
+                $('#display-standard').text(data.standard);
+                $('#spec-details-container i.fa-solid:first').removeClass().addClass('fa-solid ' + data.icon + ' text-2xl');
+
+                $(this).fadeIn(200);
+            });
+        });
+
+        // Portfolio filtering controls via Tabs
+        $('.filter-btn').on('click', function() {
+            $('.filter-btn').removeClass('active-filter bg-osam-blue text-white shadow-lg shadow-blue-100').addClass('bg-white text-slate-500 border-slate-200');
+            $(this).addClass('active-filter bg-osam-blue text-white shadow-lg shadow-blue-100').removeClass('bg-white text-slate-500 border-slate-200');
+
+            const filter = $(this).data('filter');
+            const items = $('.product-item');
+
+            if (filter === 'all') {
+                items.fadeOut(200).promise().done(function() {
+                    items.fadeIn(200);
+                });
+            } else {
+                items.fadeOut(200).promise().done(function() {
+                    items.filter(`[data-category="${filter}"]`).fadeIn(200);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
